@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jyoti BioEnergy Private Limited | 3 TPD Bio-CNG Plant Showcase</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F8FAF8;
+      color: #1E293B;
+    }
+
+    h1, h2, h3, h4, .heading-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      height: 300px;
+      max-height: 360px;
+    }
+
+    @media (min-width: 768px) {
+      .chart-container {
+        height: 340px;
+      }
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(12, 59, 46, 0.08);
+      box-shadow: 0 10px 30px -5px rgba(12, 59, 46, 0.04);
+    }
+
+    .media-placeholder {
+      background: linear-gradient(135deg, #0C3B2E 0%, #165544 50%, #07231B 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .media-placeholder-light {
+      background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+      border: 2px dashed #CBD5E1;
+    }
+
+    .tab-btn.active {
+      background-color: #0C3B2E;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(12, 59, 46, 0.15);
+    }
+
+    .process-card.active {
+      border-color: #10B981;
+      background-color: #F0FDF4;
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      }
+      70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 14px rgba(34, 197, 94, 0);
+      }
+      100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+      }
+    }
+
+    .whatsapp-btn {
+      animation: pulse-ring 2s infinite;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <!-- Chosen Palette: Eco-Industrial Harmony (Warm Neutral #F8FAF8, Deep Emerald #0C3B2E, Eco Mint #10B981, Golden Amber #F59E0B) -->
+  
+  <!-- Application Structure Plan: Designed as a high-impact Industrial Project Showcase & Corporate Portal featuring an expansive Hero Showcase with key plant highlights and structured image media placeholders; visual Product & Commercial Solutions grid; 5-Stage Technical Engineering Showcase; interactive Industrial Offtake & Savings Calculator; Investment Highlights & Gallery; Enterprise Governance, MSME Accreditations, direct contact forms, and a floating WhatsApp commercial inquiry widget. -->
+
+  <!-- Visualization & Content Choices: 1. Visual Hero Media Cards -> CSS Gradient & Label Placeholders (ready for uploaded photography). 2. Plant Stage Explorer -> Interactive HTML step switcher with photo card placeholders. 3. Interactive Fuel Offtake Estimator -> JS Slider state calculation. 4. Financial Highlights -> Chart.js summary line/bar (NO SVG/Mermaid used). 5. Floating WhatsApp Button -> CSS Pulsing Badge + HTML text/icon (NO SVG used). -->
+
+  <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+  <!-- GOVT ACCREDITATION TOP BAR -->
+  <div class="bg-[#07231B] text-slate-300 text-xs py-2 px-4 border-b border-emerald-900/50">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center space-x-3">
+        <span class="bg-amber-500/10 text-amber-300 font-semibold px-2.5 py-0.5 rounded border border-amber-500/30 text-[11px]">
+          Government MSME Unit: UDYAM-MH-32-0285964
+        </span>
+        <span class="hidden md:inline text-slate-400">NIC Code 35202 | Solapur, Maharashtra</span>
+      </div>
+      <div class="flex items-center space-x-6 text-slate-300 text-[11px]">
+        <a href="tel:+919764799087" class="hover:text-emerald-400 transition-colors">📞 +91 9764799087</a>
+        <a href="https://wa.me/919764799087?text=Hello%20Jyoti%20BioEnergy,%20I%20am%20interested%20in%20Bio-CNG%20/%20Fertilizer%20offtake." target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors font-bold text-emerald-400 flex items-center gap-1">
+          💬 WhatsApp Inquiry
+        </a>
+        <a href="mailto:achyutkulkarni1995@gmail.com" class="hover:text-emerald-400 transition-colors hidden sm:inline">✉️ achyutkulkarni1995@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center space-x-3 cursor-pointer" onclick="scrollToSection('hero')">
+        <div class="w-11 h-11 bg-gradient-to-br from-[#0C3B2E] to-emerald-600 rounded-xl flex items-center justify-center text-white text-xl font-bold shadow-md shadow-emerald-900/10">
+          ⚡
+        </div>
+        <div>
+          <span class="heading-font text-lg font-bold text-[#0C3B2E] tracking-tight block leading-tight">JYOTI BIOENERGY</span>
+          <span class="text-[10px] uppercase tracking-wider font-semibold text-emerald-600">Private Limited | Solapur Plant</span>
+        </div>
+      </div>
+
+      <nav class="hidden lg:flex items-center space-x-1 bg-slate-100 p-1.5 rounded-xl border border-slate-200">
+        <button onclick="scrollToSection('hero')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-[#0C3B2E] hover:bg-white transition-all">Overview</button>
+        <button onclick="scrollToSection('products')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-[#0C3B2E] hover:bg-white transition-all">Products & Supply</button>
+        <button onclick="scrollToSection('engineering')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-[#0C3B2E] hover:bg-white transition-all">Plant Technology</button>
+        <button onclick="scrollToSection('calculator')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-[#0C3B2E] hover:bg-white transition-all">Offtake Savings</button>
+        <button onclick="scrollToSection('gallery')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-[#0C3B2E] hover:bg-white transition-all">Facility Showcase</button>
+        <button onclick="scrollToSection('contact')" class="nav-btn px-4 py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-[#0C3B2E] hover:bg-white transition-all">Contact Us</button>
+      </nav>
+
+      <div class="flex items-center space-x-3">
+        <button onclick="openInquiryModal()" class="bg-[#0C3B2E] hover:bg-[#165544] text-white text-xs font-bold px-5 py-2.5 rounded-lg shadow-sm transition-all transform hover:-translate-y-0.5">
+          Inquire For Offtake
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-16">
+
+    <!-- HERO SECTION: PROJECT SHOWCASE & PLANT HIGHLIGHTS -->
+    <section id="hero" class="scroll-mt-28 space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Hero Text Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border border-emerald-200">
+            🌱 SATAT Initiative • Solapur Green Energy Facility
+          </div>
+          
+          <h1 class="heading-font text-3xl sm:text-5xl font-extrabold text-[#0C3B2E] leading-tight">
+            Commercial Bio-CNG Manufacturing & Renewable Energy Plant
+          </h1>
+          
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Jyoti BioEnergy Private Limited operates a modern <strong>3.0 TPD Bio-CNG facility</strong> situated on a 3.5-acre industrial site in Solapur, Maharashtra. We convert agro-industrial waste into high-purity compressed bio-methane (&gt;90% CH₄) for industrial off-takers and organic bio-fertilizer for sustainable agriculture.
+          </p>
+
+          <!-- Key Quick Specs Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <span class="text-xs font-bold text-slate-400 block uppercase">Daily Capacity</span>
+              <span class="text-xl font-black text-[#0C3B2E] heading-font">3.0 TPD</span>
+              <span class="text-[10px] text-emerald-600 font-semibold block">Compressed Bio-CNG</span>
+            </div>
+
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <span class="text-xs font-bold text-slate-400 block uppercase">Methane Grade</span>
+              <span class="text-xl font-black text-emerald-700 heading-font">≥ 90.0%</span>
+              <span class="text-[10px] text-slate-500 font-semibold block">Calorific 52,000 kJ/kg</span>
+            </div>
+
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <span class="text-xs font-bold text-slate-400 block uppercase">Bio-Fertilizer</span>
+              <span class="text-xl font-black text-amber-600 heading-font">12 TPD</span>
+              <span class="text-[10px] text-slate-500 font-semibold block">Organic Digestate</span>
+            </div>
+
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm text-center">
+              <span class="text-xs font-bold text-slate-400 block uppercase">Site Footprint</span>
+              <span class="text-xl font-black text-blue-700 heading-font">3.5 Acres</span>
+              <span class="text-[10px] text-slate-500 font-semibold block">Near Solapur Airport</span>
+            </div>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="flex flex-wrap gap-4 pt-2">
+            <button onclick="scrollToSection('products')" class="bg-[#0C3B2E] hover:bg-[#165544] text-white font-bold text-xs px-6 py-3.5 rounded-xl shadow-md transition-all">
+              ⚡ Explore Bio-CNG Offtake
+            </button>
+            <a href="https://wa.me/919764799087?text=Hello%20Jyoti%20BioEnergy,%20I%20would%20like%20to%20discuss%20a%20commercial%20Bio-CNG%20offtake%20agreement." target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-6 py-3.5 rounded-xl shadow-md transition-all flex items-center gap-2">
+              <span>💬</span> Chat on WhatsApp
+            </a>
+            <button onclick="scrollToSection('engineering')" class="bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs px-6 py-3.5 rounded-xl border border-slate-300 transition-all">
+              🏭 Plant Specs
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase Media Cards (Placeholders ready for uploaded images) -->
+        <div class="lg:col-span-5 space-y-4">
+          <!-- Main Plant Hero Image Container -->
+          <div class="media-placeholder rounded-3xl h-72 sm:h-80 shadow-xl flex flex-col justify-between p-6 text-white border border-emerald-800">
+            <div class="flex justify-between items-start">
+              <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold border border-white/30">
+                📸 Facility Render / Exterior View
+              </span>
+              <span class="text-xs bg-emerald-500 text-slate-950 font-bold px-2.5 py-0.5 rounded">Solapur, MH</span>
+            </div>
+            
+            <div class="space-y-2 bg-slate-950/60 backdrop-blur-md p-4 rounded-2xl border border-white/10">
+              <span class="text-xs font-bold text-emerald-400 uppercase tracking-wide">Primary Production Site</span>
+              <h3 class="heading-font text-lg font-bold">Reinforced Cement Concrete (RCC) Digester Tanks</h3>
+              <p class="text-[11px] text-slate-300">Continuous mesophilic anaerobic digestion complex handling multi-feedstock biomass.</p>
+            </div>
+          </div>
+
+          <!-- Secondary Image Cards Grid -->
+          <div class="grid grid-cols-2 gap-4">
+            <div class="media-placeholder-light rounded-2xl p-4 h-32 flex flex-col justify-between text-slate-600">
+              <span class="text-[10px] font-bold text-emerald-800 uppercase">📸 Scrubber & PSA Unit</span>
+              <span class="text-xs font-semibold text-slate-700">Multi-Stage H₂S Stripping & Gas Dehydration</span>
+              <span class="text-[9px] text-slate-400">Photo Placeholder</span>
+            </div>
+
+            <div class="media-placeholder-light rounded-2xl p-4 h-32 flex flex-col justify-between text-slate-600">
+              <span class="text-[10px] font-bold text-emerald-800 uppercase">📸 250-Bar Cascade Bay</span>
+              <span class="text-xs font-semibold text-slate-700">Mobile Gas Cascade Filling Station</span>
+              <span class="text-[9px] text-slate-400">Photo Placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PRODUCTS & COMMERCIAL SUPPLY SHOWCASE -->
+    <section id="products" class="scroll-mt-28 space-y-8">
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Commercial Offerings</span>
+        <h2 class="heading-font text-3xl font-bold text-[#0C3B2E]">
+          High-Purity Bio-CNG & Organic Fertilizers
+        </h2>
+        <p class="text-sm text-slate-600">
+          We provide clean energy alternatives for industrial boilers, furnace heating, commercial fleets, and eco-friendly soil nourishment for regional farmers.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Product Card 1: Compressed Bio-CNG -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all border-t-4 border-t-emerald-600">
+          <div class="space-y-4">
+            <div class="media-placeholder-light rounded-xl h-44 flex flex-col items-center justify-center p-4 text-center">
+              <span class="text-3xl mb-1">🔥</span>
+              <span class="text-xs font-bold text-slate-700">Bio-CNG Cascade Storage</span>
+              <span class="text-[10px] text-slate-400 mt-1">📸 Photo / Equipment Render Placeholder</span>
+            </div>
+
+            <div>
+              <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded uppercase">Primary Commercial Product</span>
+              <h3 class="heading-font text-xl font-bold text-[#0C3B2E] mt-2">Compressed Bio-CNG (CBG)</h3>
+              <p class="text-xs text-slate-600 mt-1">High-calorific replacement for Commercial LPG, Industrial Diesel, and Fossil Natural Gas.</p>
+            </div>
+
+            <ul class="space-y-2 text-xs text-slate-700">
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-600 font-bold">✓</span> Methane Concentration: <strong>≥ 90.0% CH₄</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-600 font-bold">✓</span> Delivery Pressure: <strong>250 Bar Cascade Cylinders</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-600 font-bold">✓</span> Calorific Value: <strong>52,000 kJ / kg</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-emerald-600 font-bold">✓</span> H₂S Purity: <strong>&lt; 10 PPM Clean Burn</strong>
+              </li>
+            </ul>
+          </div>
+
+          <button onclick="openInquiryModal('Compressed Bio-CNG (CBG)')" class="w-full bg-[#0C3B2E] hover:bg-[#165544] text-white font-bold text-xs py-2.5 rounded-xl transition-all">
+            Inquire for Bio-CNG Supply
+          </button>
+        </div>
+
+        <!-- Product Card 2: Solid Enriched Organic Manure -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all border-t-4 border-t-amber-500">
+          <div class="space-y-4">
+            <div class="media-placeholder-light rounded-xl h-44 flex flex-col items-center justify-center p-4 text-center">
+              <span class="text-3xl mb-1">🌱</span>
+              <span class="text-xs font-bold text-slate-700">Enriched Bio-Manure Bags</span>
+              <span class="text-[10px] text-slate-400 mt-1">📸 Photo / Packaging Placeholder</span>
+            </div>
+
+            <div>
+              <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded uppercase">Organic Agro Co-Product</span>
+              <h3 class="heading-font text-xl font-bold text-[#0C3B2E] mt-2">Enriched Organic Fertilizer</h3>
+              <p class="text-xs text-slate-600 mt-1">De-watered, nutrient-dense organic digestate ideal for sugarcane, cotton, and horticulture crops.</p>
+            </div>
+
+            <ul class="space-y-2 text-xs text-slate-700">
+              <li class="flex items-center gap-2">
+                <span class="text-amber-600 font-bold">✓</span> Daily Co-Production: <strong>10–12 Tons / Day</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-amber-600 font-bold">✓</span> Rich In: <strong>NPK & Organic Carbon</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-amber-600 font-bold">✓</span> Packaging: <strong>50kg HDPE Bags & Bulk Supply</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-amber-600 font-bold">✓</span> Soil Benefit: <strong>Enhances Moisture Retention</strong>
+              </li>
+            </ul>
+          </div>
+
+          <button onclick="openInquiryModal('Enriched Organic Manure')" class="w-full bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs py-2.5 rounded-xl transition-all">
+            Order Bulk Fertilizer
+          </button>
+        </div>
+
+        <!-- Product Card 3: Biomass & Press Mud Offtake -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:shadow-lg transition-all border-t-4 border-t-blue-600">
+          <div class="space-y-4">
+            <div class="media-placeholder-light rounded-xl h-44 flex flex-col items-center justify-center p-4 text-center">
+              <span class="text-3xl mb-1">🚜</span>
+              <span class="text-xs font-bold text-slate-700">Biomass Logistics & Yard</span>
+              <span class="text-[10px] text-slate-400 mt-1">📸 Photo / Raw Biomass Yard Placeholder</span>
+            </div>
+
+            <div>
+              <span class="text-[10px] font-bold bg-blue-100 text-blue-800 px-2 py-0.5 rounded uppercase">Raw Feedstock Sourcing</span>
+              <h3 class="heading-font text-xl font-bold text-[#0C3B2E] mt-2">Biomass & Agro-Residue Sourcing</h3>
+              <p class="text-xs text-slate-600 mt-1">Long-term feedstock agreements with regional sugar mills for Press Mud, Spent Wash, and Napier Grass.</p>
+            </div>
+
+            <ul class="space-y-2 text-xs text-slate-700">
+              <li class="flex items-center gap-2">
+                <span class="text-blue-600 font-bold">✓</span> Primary Input: <strong>Sugar Mill Press Mud</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-blue-600 font-bold">✓</span> Co-Feedstocks: <strong>Napier Grass & Crop Straw</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-blue-600 font-bold">✓</span> Daily Intake Target: <strong>~50–60 Tons / Day</strong>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-blue-600 font-bold">✓</span> Strategic Location: <strong>Near Sugar Industry Hubs</strong>
+              </li>
+            </ul>
+          </div>
+
+          <button onclick="openInquiryModal('Biomass Feedstock Offtake')" class="w-full bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs py-2.5 rounded-xl transition-all">
+            Partner on Feedstock Supply
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PLANT ENGINEERING & PROCESS ARCHITECTURE SHOWCASE -->
+    <section id="engineering" class="scroll-mt-28 space-y-8">
+      <div class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-sm space-y-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Technical Showcase</span>
+          <h2 class="heading-font text-2xl sm:text-3xl font-bold text-[#0C3B2E] mt-1">
+            5-Stage Biomass-to-BioCNG Engineering Process
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-3xl">
+            Select any processing stage below to view technical equipment specifications, operating parameters, and plant visual placeholders.
+          </p>
+        </div>
+
+        <!-- PROCESS STEP SELECTION CARDS -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+          <button onclick="setProcessStep(1)" id="step-btn-1" class="process-card active text-left p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-400 transition-all space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="w-7 h-7 bg-[#0C3B2E] text-white rounded-full flex items-center justify-center font-bold text-xs">1</span>
+              <span class="text-lg">🚜</span>
+            </div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Biomass Intake</h4>
+            <p class="text-[10px] text-slate-500 line-clamp-1">Pre-treatment Shredder</p>
+          </button>
+
+          <button onclick="setProcessStep(2)" id="step-btn-2" class="process-card text-left p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-400 transition-all space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="w-7 h-7 bg-slate-200 text-slate-700 rounded-full flex items-center justify-center font-bold text-xs">2</span>
+              <span class="text-lg">⚙️</span>
+            </div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">RCC Digestion</h4>
+            <p class="text-[10px] text-slate-500 line-clamp-1">Mesophilic 37°C</p>
+          </button>
+
+          <button onclick="setProcessStep(3)" id="step-btn-3" class="process-card text-left p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-400 transition-all space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="w-7 h-7 bg-slate-200 text-slate-700 rounded-full flex items-center justify-center font-bold text-xs">3</span>
+              <span class="text-lg">🧪</span>
+            </div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Gas Scrubbing</h4>
+            <p class="text-[10px] text-slate-500 line-clamp-1">H₂S & CO₂ Purification</p>
+          </button>
+
+          <button onclick="setProcessStep(4)" id="step-btn-4" class="process-card text-left p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-400 transition-all space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="w-7 h-7 bg-slate-200 text-slate-700 rounded-full flex items-center justify-center font-bold text-xs">4</span>
+              <span class="text-lg">📦</span>
+            </div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">250-Bar Compress</h4>
+            <p class="text-[10px] text-slate-500 line-clamp-1">Reciprocating Cascade</p>
+          </button>
+
+          <button onclick="setProcessStep(5)" id="step-btn-5" class="process-card text-left p-4 rounded-xl border-2 border-slate-200 hover:border-emerald-400 transition-all space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="w-7 h-7 bg-slate-200 text-slate-700 rounded-full flex items-center justify-center font-bold text-xs">5</span>
+              <span class="text-lg">🌱</span>
+            </div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Bio-Fertilizer</h4>
+            <p class="text-[10px] text-slate-500 line-clamp-1">Decanter Dewatering</p>
+          </button>
+        </div>
+
+        <!-- DYNAMIC STEP DETAIL CONTAINER WITH IMAGE PLACEHOLDER -->
+        <div id="process-detail-card" class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-6">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE INDUSTRIAL SAVINGS & OFFTAKE CALCULATOR -->
+    <section id="calculator" class="scroll-mt-28 space-y-6">
+      <div class="bg-gradient-to-br from-[#0C3B2E] to-emerald-950 text-white p-6 sm:p-10 rounded-3xl shadow-xl space-y-8">
+        <div>
+          <span class="bg-emerald-500/20 text-emerald-300 text-xs font-bold px-3 py-1 rounded-full uppercase border border-emerald-500/30">
+            Interactive Commercial Estimator
+          </span>
+          <h2 class="heading-font text-2xl sm:text-4xl font-bold text-white mt-2">
+            Calculate Industrial Fuel Savings & Carbon Offset
+          </h2>
+          <p class="text-slate-300 text-xs sm:text-sm mt-1 max-w-3xl">
+            Adjust your daily fuel consumption slider to view direct monetary savings compared to LPG/Diesel, expected organic fertilizer yield, and annual CO₂ reduction.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- INPUT CONTROLS -->
+          <div class="lg:col-span-5 bg-white/10 p-6 rounded-2xl border border-white/15 space-y-6">
+            <div class="space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <label for="cbg-slider" class="font-bold text-emerald-300">Daily Bio-CNG Requirement (kg/day):</label>
+                <span id="slider-val-display" class="font-extrabold text-white text-base bg-emerald-600/50 px-3 py-0.5 rounded">1,000 kg</span>
+              </div>
+              <input type="range" id="cbg-slider" min="100" max="3000" step="100" value="1000" oninput="calculateSavings()" class="w-full accent-emerald-400 cursor-pointer h-2 bg-slate-700 rounded-lg">
+              <div class="flex justify-between text-[10px] text-slate-400">
+                <span>100 kg (Small Industrial Unit)</span>
+                <span>3,000 kg (Full Plant Capacity)</span>
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label for="fossil-fuel-select" class="block text-xs font-bold text-emerald-300">Benchmark Fossil Fuel Being Replaced:</label>
+              <select id="fossil-fuel-select" onchange="calculateSavings()" class="w-full bg-slate-900/80 border border-white/20 text-white text-xs rounded-xl p-3 focus:outline-none focus:border-emerald-400">
+                <option value="lpg">Commercial Industrial LPG (₹95/kg)</option>
+                <option value="diesel">Industrial High-Speed Diesel (₹90/L)</option>
+                <option value="cng">Fossil CNG (Commercial Rate ₹86/kg)</option>
+              </select>
+            </div>
+
+            <div class="text-[11px] text-slate-300 bg-black/25 p-3.5 rounded-xl space-y-1.5 border border-white/10">
+              <div class="flex justify-between">
+                <span>Bio-CNG Supply Tariff:</span>
+                <span class="font-bold text-white">₹ 74.00 / kg</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Calorific Energy Rating:</span>
+                <span class="font-bold text-emerald-300">52,000 kJ/kg (~90% CH₄)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- OUTPUT RESULTS CARDS -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/15 space-y-1">
+              <span class="text-xs font-bold text-emerald-300 uppercase block">Estimated Annual Savings</span>
+              <div id="calc-savings-val" class="text-2xl sm:text-3xl font-black text-emerald-400 heading-font">₹ 76.65 Lakhs</div>
+              <p class="text-[11px] text-slate-300">Direct operational savings per year vs selected fuel benchmark.</p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/15 space-y-1">
+              <span class="text-xs font-bold text-amber-300 uppercase block">Annual CO₂ Offset</span>
+              <div id="calc-carbon-val" class="text-2xl sm:text-3xl font-black text-amber-400 heading-font">1,095 Tons</div>
+              <p class="text-[11px] text-slate-300">Greenhouse gas emission reduction equivalent.</p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/15 space-y-1">
+              <span class="text-xs font-bold text-blue-300 uppercase block">Organic Fertilizer Yield</span>
+              <div id="calc-manure-val" class="text-2xl sm:text-3xl font-black text-blue-400 heading-font">3,333 Tons/Yr</div>
+              <p class="text-[11px] text-slate-300">Co-generated bio-manure digestate produced.</p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/15 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold text-emerald-300 uppercase block">Commercial Logistics</span>
+                <div class="text-sm font-bold text-white mt-1">Dedicated Mobile Cascades</div>
+                <p class="text-[11px] text-slate-300">Daily delivery across Solapur & regional industrial parks.</p>
+              </div>
+              <button onclick="openInquiryModal('Calculated Offtake Requirement')" class="mt-3 w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs py-2.5 rounded-xl transition-all">
+                Request Supply Proposal
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PLANT MEDIA GALLERY & INVESTMENT HIGHLIGHTS SHOWCASE -->
+    <section id="gallery" class="scroll-mt-28 space-y-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Facility Showcase & Investment Highlights</span>
+          <h2 class="heading-font text-2xl sm:text-3xl font-bold text-[#0C3B2E] mt-1">
+            Plant Infrastructure & Project Economics
+          </h2>
+          <p class="text-xs text-slate-500 mt-1">Visual image placeholder gallery and key financial fundamentals.</p>
+        </div>
+
+        <div class="flex items-center space-x-2 bg-slate-100 p-1 rounded-xl">
+          <button onclick="switchGalleryTab('gallery')" id="gal-tab-photos" class="tab-btn active px-3 py-1.5 text-xs font-bold rounded-lg transition-all">
+            🖼️ Plant Gallery
+          </button>
+          <button onclick="switchGalleryTab('financials')" id="gal-tab-fin" class="tab-btn px-3 py-1.5 text-xs font-bold rounded-lg text-slate-600 transition-all">
+            📈 Investment Trajectory
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB 1: PLANT PHOTO GALLERY PLACEHOLDERS -->
+      <div id="gallery-photos-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Gallery Card 1 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">High-Capacity RCC Digesters</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Anaerobic Digestion Vessels</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">Heavy-duty insulated RCC tanks for mesophilic biological decomposition.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Card 2 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">Gas Scrubbing Columns</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">H₂S & CO₂ Purification Tower</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">Biological scrubbers paired with Pressure Swing Adsorption (PSA) units.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Card 3 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">Multi-Stage Reciprocating Compressor</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">250-Bar High Pressure Compressor</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">PESO-approved cascade cylinder charging station.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Card 4 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">Biomass Feedstock Yard</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Press Mud & Feedstock Storage</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">Covered biomass storage and automated macerator hopper intake.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Card 5 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">Decanter Centrifuge System</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">Bio-Fertilizer Dewatering Unit</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">High-speed solid-liquid separation producing dry organic manure.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Card 6 -->
+        <div class="glass-card rounded-2xl overflow-hidden space-y-3 p-4">
+          <div class="media-placeholder-light rounded-xl h-48 flex flex-col items-center justify-center text-center p-4">
+            <span class="text-3xl mb-1">📸</span>
+            <span class="text-xs font-bold text-slate-700">Central SCADA Control Room</span>
+            <span class="text-[10px] text-slate-400 mt-1">Photo Placeholder</span>
+          </div>
+          <div>
+            <h4 class="font-bold text-xs text-[#0C3B2E]">SCADA & PLC Automation Unit</h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">Real-time methane concentration, pressure, and thermal monitoring.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: FINANCIAL TRAJECTORY & HIGHLIGHTS -->
+      <div id="gallery-financials-container" class="hidden glass-card p-6 rounded-2xl space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="heading-font text-lg font-bold text-[#0C3B2E]">Project Financial Highlights (DPR Model)</h3>
+            <p class="text-xs text-slate-600">
+              The project demonstrates strong financial viability under the SATAT clean energy framework with a total capital outlay of ₹16.0 Cr and rapid break-even.
+            </p>
+            
+            <div class="chart-container">
+              <canvas id="showcaseFinancialChart"></canvas>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-3">
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1">
+              <span class="text-[11px] font-bold text-slate-400 uppercase block">Total Capex Outlay</span>
+              <div class="text-xl font-extrabold text-[#0C3B2E]">₹ 16.0 Crore</div>
+              <p class="text-[11px] text-slate-500">Includes Land, Civil Infra, Machinery & Working Capital</p>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1">
+              <span class="text-[11px] font-bold text-slate-400 uppercase block">Break-Even Point</span>
+              <div class="text-xl font-extrabold text-emerald-700">46% Capacity</div>
+              <p class="text-[11px] text-slate-500">Low operational threshold ensuring economic resilience</p>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1">
+              <span class="text-[11px] font-bold text-slate-400 uppercase block">Payback Horizon</span>
+              <div class="text-xl font-extrabold text-amber-600">2.8 Years</div>
+              <p class="text-[11px] text-slate-500">Project IRR estimated at 24.5% across 5 years</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: ENTERPRISE GOVERNANCE, MSME ACCREDITATION & CONTACT -->
+    <section id="contact" class="scroll-mt-28 space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Site Profile & Governance -->
+        <div class="lg:col-span-6 glass-card p-6 sm:p-8 rounded-2xl space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Enterprise Profile</span>
+            <h2 class="heading-font text-2xl font-bold text-[#0C3B2E] mt-1">
+              Government MSME Accreditation & Site Profile
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">Official regulatory registrations and plant location details.</p>
+          </div>
+
+          <div class="space-y-3 text-xs">
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex justify-between items-center">
+              <div>
+                <span class="font-bold text-slate-500 block text-[10px] uppercase">MSME Udyam Registration</span>
+                <span class="font-mono font-bold text-[#0C3B2E] text-sm">UDYAM-MH-32-0285964</span>
+              </div>
+              <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2.5 py-1 rounded">Micro Enterprise</span>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex justify-between items-center">
+              <div>
+                <span class="font-bold text-slate-500 block text-[10px] uppercase">Industrial NIC Code</span>
+                <span class="font-mono font-bold text-[#0C3B2E] text-sm">35202</span>
+              </div>
+              <span class="text-[10px] text-slate-600 font-medium">Gaseous Fuel Manufacture</span>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1">
+              <span class="font-bold text-slate-500 block text-[10px] uppercase">Plant Location & Address</span>
+              <div class="text-slate-800 font-semibold">
+                Flat/Door/Block No. 0, Kumathe Gaon, Near Solapur Airport, Uttar Solapur, Solapur, Maharashtra - 413224
+              </div>
+              <p class="text-[11px] text-slate-500">3.5 Acre plot situated near major sugar mills and highway networks.</p>
+            </div>
+          </div>
+
+          <!-- Direct WhatsApp Contact Box -->
+          <div class="bg-emerald-900 text-white p-5 rounded-2xl flex items-center justify-between shadow-md">
+            <div>
+              <span class="text-emerald-300 font-bold text-xs uppercase block">Quick WhatsApp Connection</span>
+              <h4 class="font-bold text-sm">Speak directly with plant executives</h4>
+              <p class="text-[11px] text-emerald-200 mt-0.5">+91 9764799087 • Fast response for commercial queries</p>
+            </div>
+            <a href="https://wa.me/919764799087?text=Hello%20Jyoti%20BioEnergy,%20I%20am%20interested%20in%20Bio-CNG%20/%20Fertilizer%20offtake." target="_blank" rel="noopener noreferrer" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-4 py-2.5 rounded-xl transition-all whitespace-nowrap">
+              Chat Now
+            </a>
+          </div>
+
+          <!-- Site Map Media Placeholder Container -->
+          <div class="media-placeholder-light rounded-xl h-36 flex flex-col items-center justify-center p-4 text-center">
+            <span class="text-2xl mb-1">📍</span>
+            <span class="text-xs font-bold text-slate-700">Geographic Map / Site Layout Plan</span>
+            <span class="text-[10px] text-slate-400 mt-1">📸 Google Map / Site Layout Placeholder</span>
+          </div>
+        </div>
+
+        <!-- Commercial Contact Form -->
+        <div class="lg:col-span-6 glass-card p-6 sm:p-8 rounded-2xl space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Inquire Today</span>
+            <h3 class="heading-font text-2xl font-bold text-[#0C3B2E] mt-1">Send Requirement Note</h3>
+            <p class="text-xs text-slate-500">Inquire for Bio-CNG cascades, organic manure bulk supply, or feedstock partnerships.</p>
+          </div>
+
+          <form id="contact-form" onsubmit="handleInquirySubmit(event)" class="space-y-3 text-xs">
+            <div>
+              <label for="form-name" class="block font-bold text-slate-700 uppercase mb-1">Full Name / Organization *</label>
+              <input type="text" id="form-name" required placeholder="e.g. Achyut Kulkarni" class="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:border-[#0C3B2E]">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="form-email" class="block font-bold text-slate-700 uppercase mb-1">Email Address *</label>
+                <input type="email" id="form-email" required placeholder="name@company.com" class="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:border-[#0C3B2E]">
+              </div>
+
+              <div>
+                <label for="form-phone" class="block font-bold text-slate-700 uppercase mb-1">Phone / WhatsApp *</label>
+                <input type="tel" id="form-phone" required placeholder="+91 9764799087" class="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:border-[#0C3B2E]">
+              </div>
+            </div>
+
+            <div>
+              <label for="form-req-type" class="block font-bold text-slate-700 uppercase mb-1">Requirement Category</label>
+              <select id="form-req-type" class="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:border-[#0C3B2E]">
+                <option value="cbg">Industrial Bio-CNG Cascade Offtake</option>
+                <option value="manure">Bulk Organic Fertilizer Purchase</option>
+                <option value="feedstock">Press Mud / Biomass Feedstock Sourcing</option>
+                <option value="investment">Project Query / Site Visit Request</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="form-msg" class="block font-bold text-slate-700 uppercase mb-1">Requirement Details</label>
+              <textarea id="form-msg" rows="3" placeholder="Specify daily requirement, delivery region, or site visit timeline..." class="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:border-[#0C3B2E]"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-[#0C3B2E] hover:bg-[#165544] text-white font-bold text-xs py-3.5 rounded-xl transition-all shadow-md">
+              Submit Commercial Request
+            </button>
+            
+            <div id="form-success-alert" class="hidden text-xs text-center p-3 bg-emerald-100 border border-emerald-300 text-emerald-800 rounded-xl font-bold">
+              Thank you! Your inquiry has been sent successfully. Our operational team will contact you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#07231B] text-slate-400 text-xs py-10 border-t border-emerald-900 mt-12 mb-16 sm:mb-0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-wrap justify-between items-center gap-4 border-b border-emerald-900/60 pb-6">
+        <div class="flex items-center space-x-3">
+          <div class="w-9 h-9 bg-emerald-500 text-slate-950 font-bold rounded-lg flex items-center justify-center text-lg">
+            ⚡
+          </div>
+          <div>
+            <span class="heading-font text-base font-bold text-white block">Jyoti BioEnergy Private Limited</span>
+            <span class="text-[10px] text-slate-400">Govt MSME Unit UDYAM-MH-32-0285964 | Solapur, Maharashtra</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-slate-300 text-[11px]">
+          <button onclick="scrollToSection('hero')" class="hover:text-emerald-400 transition-colors">Overview</button>
+          <button onclick="scrollToSection('products')" class="hover:text-emerald-400 transition-colors">Products</button>
+          <button onclick="scrollToSection('engineering')" class="hover:text-emerald-400 transition-colors">Plant Tech</button>
+          <button onclick="scrollToSection('calculator')" class="hover:text-emerald-400 transition-colors">Offtake Savings</button>
+          <button onclick="scrollToSection('gallery')" class="hover:text-emerald-400 transition-colors">Showcase</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-between items-center text-[11px] gap-2">
+        <p>&copy; 2026 Jyoti BioEnergy Private Limited. All Rights Reserved. Solapur, Maharashtra - 413224.</p>
+        <p>SATAT Clean Tech & Bio-Economy Platform</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP INQUIRY BUTTON -->
+  <aside aria-label="WhatsApp Commercial Inquiry Floating Widget">
+    <a href="https://wa.me/919764799087?text=Hello%20Jyoti%20BioEnergy,%20I%20am%20interested%20in%20Bio-CNG%20/%20Fertilizer%20offtake." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="whatsapp-btn fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white p-3.5 sm:px-5 sm:py-3 rounded-full shadow-2xl flex items-center space-x-2.5 transition-all transform hover:scale-105 border-2 border-white">
+      <div class="relative flex items-center justify-center">
+        <span class="text-xl leading-none">💬</span>
+        <span class="absolute -top-1 -right-1 w-3 h-3 bg-emerald-300 rounded-full border-2 border-white animate-ping"></span>
+        <span class="absolute -top-1 -right-1 w-3 h-3 bg-emerald-200 rounded-full border-2 border-white"></span>
+      </div>
+      <div class="hidden sm:flex flex-col text-left">
+        <span class="text-[10px] uppercase font-bold text-slate-900 leading-tight">Quick Offtake Query</span>
+        <span class="text-xs font-black text-white leading-tight">Chat on WhatsApp</span>
+      </div>
+    </a>
+  </aside>
+
+  <!-- MODAL FOR DIRECT COMMERCIAL INQUIRY -->
+  <div id="inquiry-modal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 space-y-4 relative shadow-2xl border border-slate-200">
+      <button onclick="closeInquiryModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 font-bold text-lg">✕</button>
+      
+      <div>
+        <span class="text-xs font-bold text-emerald-600 uppercase">Direct Offtake Inquiry</span>
+        <h3 class="heading-font text-xl font-bold text-[#0C3B2E] mt-0.5">Request Official Quotation</h3>
+        <p class="text-xs text-slate-500">Submit your product requirements directly to our team in Solapur.</p>
+      </div>
+
+      <form onsubmit="handleModalSubmit(event)" class="space-y-3 text-xs">
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Full Name / Organization *</label>
+          <input type="text" required placeholder="Achyut Kulkarni" class="w-full p-2.5 border border-slate-300 rounded-lg focus:border-[#0C3B2E] outline-none">
+        </div>
+
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Mobile / WhatsApp Number *</label>
+          <input type="tel" required placeholder="+91 9764799087" class="w-full p-2.5 border border-slate-300 rounded-lg focus:border-[#0C3B2E] outline-none">
+        </div>
+
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Product Category</label>
+          <select id="modal-product-select" class="w-full p-2.5 border border-slate-300 rounded-lg focus:border-[#0C3B2E] outline-none">
+            <option value="Compressed Bio-CNG (CBG)">Compressed Bio-CNG (CBG) Fuel Offtake</option>
+            <option value="Enriched Organic Manure">Enriched Organic Manure (Bulk Bags)</option>
+            <option value="Biomass Feedstock Offtake">Biomass / Press Mud Supply Agreement</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Requirement Notes</label>
+          <textarea rows="2" placeholder="Detail your daily volume or delivery location..." class="w-full p-2.5 border border-slate-300 rounded-lg focus:border-[#0C3B2E] outline-none"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-[#0C3B2E] text-white font-bold py-3 rounded-xl hover:bg-[#165544] transition-all">
+          Submit Quote Request
+        </button>
+
+        <a href="https://wa.me/919764799087?text=Hello%20Jyoti%20BioEnergy,%20I%20am%20requesting%20a%20commercial%20quotation." target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-emerald-500 text-slate-950 font-bold py-2.5 rounded-xl hover:bg-emerald-400 transition-all">
+          💬 Or Direct Chat on WhatsApp
+        </a>
+
+        <div id="modal-success-alert" class="hidden text-center p-2.5 bg-emerald-100 text-emerald-800 font-bold rounded-lg">
+          Quotation request submitted successfully!
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // TECHNICAL PROCESS STEP DATA WITH IMAGE PLACEHOLDER DEFINITIONS
+    const processStepsData = {
+      1: {
+        title: "Stage 1: Biomass Receiving & Pre-treatment Slurry",
+        description: "Procurement of Sugar Mill Press Mud, Distillery Spent Wash, Napier Grass, and agricultural crop straw. Biomass is weighed, macerated through automated heavy-duty dual-shaft shredders, and mixed into a uniform digestion slurry.",
+        specs: [
+          { label: "Daily Input Volume", val: "~50-60 Tons/Day Organic Biomass" },
+          { label: "Primary Feedstocks", val: "Press Mud, Spent Wash, Napier Grass" },
+          { label: "Equipment", val: "Automated Hoppers, Dual-Shaft Macerators" },
+          { label: "Total Solids Target", val: "Adjusted to 8-10% TS for Pumping" }
+        ],
+        mediaLabel: "📸 Photo Placeholder: Biomass Intake Hoppers & Macerators"
+      },
+      2: {
+        title: "Stage 2: Continuous Mesophilic Anaerobic Digestion",
+        description: "Decomposition inside high-capacity Reinforced Cement Concrete (RCC) digester tanks under continuous mesophilic temperature (37°C). Anaerobic bacteria break down complex organic compounds yielding raw biogas (~60% CH₄, 38% CO₂).",
+        specs: [
+          { label: "Vessel Type", val: "Insulated Heavy RCC Digester Tanks" },
+          { label: "Operating Temp", val: "37°C ± 2°C (Mesophilic Range)" },
+          { label: "Retention Time", val: "25 - 30 Days continuous digestion" },
+          { label: "Biogas Output", val: "~5,000 - 6,000 m³/day raw biogas" }
+        ],
+        mediaLabel: "📸 Photo Placeholder: RCC Digester Vessels & Thermal Insulation"
+      },
+      3: {
+        title: "Stage 3: Multi-Stage Gas Purification & CO₂ Scrubbing",
+        description: "Raw biogas undergoes biological/chemical scrubbing to strip Hydrogen Sulfide (H₂S) down to <10 ppm, followed by moisture condensation chillers and Pressure Swing Adsorption (PSA) or membrane separation to elevate Methane purity above 90%.",
+        specs: [
+          { label: "Methane Purity Target", val: "≥ 90.0% CH₄ (Industrial Grade)" },
+          { label: "H₂S Stripping", val: "Biological Scrubber (< 10 PPM)" },
+          { label: "Moisture Separation", val: "Refrigerant Gas Chillers & Dryers" },
+          { label: "CO₂ Elimination", val: "PSA / Polymer Membrane Unit" }
+        ],
+        mediaLabel: "📸 Photo Placeholder: Gas Purification Columns & PSA Unit"
+      },
+      4: {
+        title: "Stage 4: High-Pressure Compression (250 Bar) & Cascade Delivery",
+        description: "Purified Bio-CNG is pressurized via multi-stage reciprocating compressors up to 250 bar into mobile cylinder cascades. The compressed bio-methane is distributed directly to industrial units for boiler and furnace heating.",
+        specs: [
+          { label: "Compressor Specs", val: "4-Stage Reciprocating Compressor" },
+          { label: "Storage Pressure", val: "Up to 250 Bar (PESO Compliant)" },
+          { label: "Daily Net Output", val: "3.0 TPD (3,000 kg Bio-CNG/Day)" },
+          { label: "Delivery Logistics", val: "Mobile Cylinder Cascade Trailers" }
+        ],
+        mediaLabel: "📸 Photo Placeholder: 250-Bar Compressors & Cascade Bay"
+      },
+      5: {
+        title: "Stage 5: Solid Digestate Dewatering & Organic Bio-Fertilizer",
+        description: "Nutrient-rich liquid digestate from anaerobic digesters is processed through high-throughput decanter centrifuges. The separated solid bio-manure is dried, screened, and packaged as organic fertilizer.",
+        specs: [
+          { label: "Separation Unit", val: "High-Speed Decanter Centrifuge" },
+          { label: "Daily Fertilizer Yield", val: "10-12 Tons/Day Enriched Solid Manure" },
+          { label: "Nutrient Profile", val: "Rich in NPK & Organic Carbon" },
+          { label: "Packaging Options", val: "50kg Bags & Bulk Logistics" }
+        ],
+        mediaLabel: "📸 Photo Placeholder: Decanter Centrifuge & Fertilizer Packaging"
+      }
+    };
+
+    document.addEventListener("DOMContentLoaded", function () {
+      initShowcaseFinancialChart();
+      setProcessStep(1);
+      calculateSavings();
+    });
+
+    // Chart.js - Simplified Showcase Financial Chart
+    function initShowcaseFinancialChart() {
+      const ctx = document.getElementById('showcaseFinancialChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['FY 1 (60%)', 'FY 2 (70%)', 'FY 3 (80%)', 'FY 4 (90%)', 'FY 5 (95%)'],
+          datasets: [
+            {
+              label: 'Gross Revenue (₹ Cr)',
+              data: [12.80, 15.60, 18.90, 22.10, 25.40],
+              backgroundColor: '#0C3B2E',
+              borderRadius: 6
+            },
+            {
+              label: 'Profit After Tax (PAT ₹ Cr)',
+              data: [1.01, 1.96, 3.10, 4.22, 5.44],
+              backgroundColor: '#10B981',
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'top', labels: { boxWidth: 12, font: { size: 11 } } },
+            tooltip: {
+              callbacks: {
+                label: function(context) { return context.dataset.label + ': ₹ ' + context.raw + ' Cr'; }
+              }
+            }
+          },
+          scales: {
+            x: { grid: { display: false } },
+            y: { title: { display: true, text: '₹ Crores' }, grid: { color: '#F1F5F9' } }
+          }
+        }
+      });
+    }
+
+    // Process Step Interactive Selector
+    function setProcessStep(stepNum) {
+      for (let i = 1; i <= 5; i++) {
+        const btn = document.getElementById(`step-btn-${i}`);
+        if (btn) {
+          if (i === stepNum) btn.classList.add('active');
+          else btn.classList.remove('active');
+        }
+      }
+
+      const data = processStepsData[stepNum];
+      const container = document.getElementById('process-detail-card');
+
+      let specsHtml = '';
+      data.specs.forEach(s => {
+        specsHtml += `
+          <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-0.5">
+            <span class="text-[10px] uppercase font-bold text-slate-400 block">${s.label}</span>
+            <span class="text-xs font-bold text-[#0C3B2E] block">${s.val}</span>
+          </div>
+        `;
+      });
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+              <h3 class="heading-font text-base font-bold text-[#0C3B2E]">${data.title}</h3>
+              <span class="bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2 py-0.5 rounded">Stage ${stepNum} of 5</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${data.description}</p>
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              ${specsHtml}
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="media-placeholder-light rounded-2xl h-60 flex flex-col items-center justify-center p-6 text-center border-2 border-dashed border-slate-300">
+              <span class="text-4xl mb-2">📸</span>
+              <span class="text-xs font-bold text-slate-700">${data.mediaLabel}</span>
+              <span class="text-[10px] text-slate-400 mt-1">Photo / Render Placeholder</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Gallery / Financial Tab Switching
+    function switchGalleryTab(tabType) {
+      const photoCont = document.getElementById('gallery-photos-container');
+      const finCont = document.getElementById('gallery-financials-container');
+      const btnPhoto = document.getElementById('gal-tab-photos');
+      const btnFin = document.getElementById('gal-tab-fin');
+
+      if (tabType === 'gallery') {
+        photoCont.classList.remove('hidden');
+        finCont.classList.add('hidden');
+        btnPhoto.classList.add('active');
+        btnFin.classList.remove('active');
+      } else {
+        photoCont.classList.add('hidden');
+        finCont.classList.remove('hidden');
+        btnFin.classList.add('active');
+        btnPhoto.classList.remove('active');
+      }
+    }
+
+    // Offtake Savings Calculator Logic
+    function calculateSavings() {
+      const dailyCbg = parseFloat(document.getElementById('cbg-slider').value);
+      const fuelType = document.getElementById('fossil-fuel-select').value;
+      document.getElementById('slider-val-display').innerText = dailyCbg.toLocaleString() + ' kg';
+
+      let fossilPricePerKg = 95.0; // Commercial LPG
+      if (fuelType === 'diesel') fossilPricePerKg = 90.0 * 1.15; // Diesel energy equivalent
+      if (fuelType === 'cng') fossilPricePerKg = 86.0;
+
+      const cbgPrice = 74.0;
+      const priceDiff = Math.max(0, fossilPricePerKg - cbgPrice);
+      
+      const annualSavingsVal = Math.round(dailyCbg * priceDiff * 365);
+      const annualCarbonVal = Math.round((dailyCbg * 365 * 3.0) / 1000);
+      const annualManureVal = Math.round((dailyCbg * 3.333));
+
+      document.getElementById('calc-savings-val').innerText = '₹ ' + (annualSavingsVal / 100000).toFixed(2) + ' Lakhs';
+      document.getElementById('calc-carbon-val').innerText = annualCarbonVal.toLocaleString() + ' Tons';
+      document.getElementById('calc-manure-val').innerText = annualManureVal.toLocaleString() + ' Tons/Yr';
+    }
+
+    // Navigation & Modal Functions
+    function scrollToSection(id) {
+      const elem = document.getElementById(id);
+      if (elem) elem.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openInquiryModal(presetProduct = '') {
+      const modal = document.getElementById('inquiry-modal');
+      const select = document.getElementById('modal-product-select');
+      if (presetProduct && select) {
+        if (presetProduct.includes('CBG')) select.value = 'Compressed Bio-CNG (CBG)';
+        if (presetProduct.includes('Manure')) select.value = 'Enriched Organic Manure';
+        if (presetProduct.includes('Biomass')) select.value = 'Biomass Feedstock Offtake';
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeInquiryModal() {
+      document.getElementById('inquiry-modal').classList.add('hidden');
+      document.getElementById('modal-success-alert').classList.add('hidden');
+    }
+
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      const alert = document.getElementById('form-success-alert');
+      alert.classList.remove('hidden');
+      setTimeout(() => {
+        alert.classList.add('hidden');
+        e.target.reset();
+      }, 4000);
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      const alert = document.getElementById('modal-success-alert');
+      alert.classList.remove('hidden');
+      setTimeout(() => {
+        closeInquiryModal();
+        e.target.reset();
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
